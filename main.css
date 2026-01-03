@@ -1,0 +1,18 @@
+button {
+    padding: 0.8em;
+    border: none;
+    background-color: antiquewhite;
+    border-radius: 3em;
+    cursor: pointer;
+}
+p {
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+input {
+    padding: 0.5em;
+    border-color: brown;
+    border-radius: 3em;
+}
